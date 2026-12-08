@@ -1,7 +1,7 @@
 # MEP Suits: HVAC Engineering Calculators
 
 <p align="center">
-  <img src="docs/assets/mep-suits-banner.png" alt="MEP Suits banner">
+  <img src="docs/assets/mep-suits-hero.webp" alt="MEP Suits banner">
 </p>
 
 **Live: https://mepsuits.pages.dev/**
